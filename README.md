@@ -1,29 +1,21 @@
-# 🎄 Tombola! (1–90)
+# 🎄 Tombola! 
 
-A festive, single-file HTML **Tombola (1–90)** built for TVs and projectors — with a 3D tumbling lottery sphere, color-matched 90-number board, 3-second suspense draw animation, **4-language support (English, Italian, Polish, Spanish — solo or bilingual)**, Italian prize celebrations, and an optional **Phone Remote Control**!
+Every year I had issues finding the PERFECT application for family Tombola (as an italian you know what I'm talking about). With this repo you can easily self host a single html that draws 90 numbers, shows them in center of screen, is available for your international friends (EN+PL+IT+ES) and you also have funny animations to trigger when someonne wins. Also you can connect with your **Phone** via a QR Code.
 
-## ✨ Features
-- **3-Part TV Layout (16:9 fullscreen, zero scrolling):**
-  - **Left half:** 3D animated rotating lottery sphere with colored numbered balls (1–90) and smooth physics.
-  - **Top right:** Full 1–90 board where each drawn cell lights up in the exact color of the drawn ball.
-  - **Bottom right:** Giant last-drawn number with spoken number words and recent draw history.
+## Features
+  - **Left half:** 3D animated rotating lottery sphere with 90 balls.
+  - **Top right:** Full board with numbers, where each drawn cell lights up in the exact color of the drawn ball.
+  - **Bottom right:** Giant last drawn number with spoken number words and recent draw history.
 - **Language Picker Before Starting:** Pick **1 language** or combine **any 2 languages simultaneously** from:
   - 🇮🇹 **Italiano** (`IT`)
   - 🇬🇧 **English** (`EN`)
   - 🇵🇱 **Polski** (`PL`)
   - 🇪🇸 **Español** (`ES`)
   - Switch languages anytime mid-game using the `🌐` button.
-- **3-Second Suspense Draw Animation:** Fast sphere vortex → mystery `?` ball drops from the top chute with drumroll suspense → giant fullscreen reveal with Santa hat, confetti, and sound effects (all synthesized offline via Web Audio API).
-- **Phone Remote Control (optional):** Click **`📱 Remote`** on the TV to show a QR code & 4-digit code — scan it on your phone to draw numbers and trigger prize celebrations from the couch.
-- **Classic Italian Prize Celebrations (with confetti, fireworks & happy music):** Triggered discreetly via keyboard or Phone Remote.
-- **Auto-Save:** Drawn numbers are saved in `localStorage` so an accidental refresh won't lose your game.
-
 ---
-
-## 🚀 Easy Ways to Use It
+## Easy Ways to Use It
 
 ### Option 1: Play directly on GitHub Pages (easiest)
-Just open the live GitHub Pages link on your TV browser or laptop connected to the TV:
 > **https://bartino.github.io/Tombola/**
 
 1. Choose **1 or 2 languages** and click **Start**.
@@ -41,7 +33,7 @@ Drop `index.html` on any static host — both the TV view (`index.html`) and the
 
 ---
 
-## ⌨️ Keyboard Shortcuts
+## Keyboard Shortcuts
 
 | Key | Action |
 | :--- | :--- |
@@ -58,4 +50,4 @@ Drop `index.html` on any static host — both the TV view (`index.html`) and the
 ---
 
 ## 📄 License
-MIT License — free to use, share, and customize for your game nights!
+MIT License — free to use, share, and customize for your needs
